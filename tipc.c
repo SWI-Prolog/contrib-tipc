@@ -66,7 +66,6 @@ static atom_t ATOM_cluster;
 static atom_t ATOM_zone;
 static atom_t ATOM_all;
 
-static atom_t ATOM_socket_type;
 static atom_t ATOM_dgram;
 static atom_t ATOM_rdm;
 static atom_t ATOM_seqpacket;
@@ -88,7 +87,6 @@ static atom_t ATOM_src_droppable;	/* "src_droppable" */
 static atom_t ATOM_dest_droppable;	/* "dest_droppable" */
 static atom_t ATOM_conn_timeout;	/* "conn_timeout" */
 
-static functor_t FUNCTOR_tipc_socket1;	/* $tipc_socket(Id) */
 static functor_t FUNCTOR_port_id;
 static functor_t FUNCTOR_name3;
 static functor_t FUNCTOR_name_seq3;
@@ -943,7 +941,6 @@ install_tipc()
   ATOM_dest_droppable  = PL_new_atom("dest_droppable");
   ATOM_conn_timeout    = PL_new_atom("conn_timeout");
 
-  ATOM_socket_type     = PL_new_atom("socket_type");
   ATOM_dgram	       = PL_new_atom("dgram");
   ATOM_rdm	       = PL_new_atom("rdm");
   ATOM_seqpacket       = PL_new_atom("seqpacket");
@@ -956,7 +953,6 @@ install_tipc()
   ATOM_string	       = PL_new_atom("string");
   ATOM_codes	       = PL_new_atom("codes");
 
-  FUNCTOR_tipc_socket1 = PL_new_functor(PL_new_atom("$tipc_socket"), 1);
   FUNCTOR_port_id      = PL_new_functor(PL_new_atom("port_id"), 2);
   FUNCTOR_name3	       = PL_new_functor(PL_new_atom("name"), 3);
   FUNCTOR_name_seq3    = PL_new_functor(PL_new_atom("name_seq"), 3);
